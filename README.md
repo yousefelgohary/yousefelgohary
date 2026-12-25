@@ -5,7 +5,7 @@
 </a>
 <br/>
 <a href="https://yousefelgohary.me">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&height=36&lines=AI+Engineer+%7C+LLMs%2C+RAG%2C+Agentic+AI+%26+Full-Stack;Automating+Document+Workflows+with+RAG+%26+Agentic+AI;Building+Full-Stack%2C+Bilingual+AI+Systems" alt="Yousef Elgohary - AI Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&height=36&lines=Building+Full-Stack%2C+Bilingual+%28AR%2FEN%29+AI+Systems;Automating+Document+Workflows+with+RAG+%26+Agentic+AI;Engineering+Evaluated%2C+Citation-Backed+LLM+Pipelines" alt="Yousef Elgohary - AI Engineer" />
 </a>
 
 <p align="center">
@@ -91,7 +91,7 @@ I am an **AI Engineer** focused on **Natural Language Processing (NLP), Large La
     <td width="50%" valign="top">
       <h3><a href="https://github.com/yousefelgohary/Sadeed">Sadeed</a> — Clinical Decision Support Co-Pilot</h3>
       <p>
-        <a href="https://sadeeed.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-sadeeed.vercel.app-10B981?style=flat-square&logo=vercel" /></a>
+        <a href="https://drive.google.com/file/d/1Vv3Jc4V8Gmwe0TxBhu3xhJIxzIqrduRM/view?usp=drive_link"><img src="https://img.shields.io/badge/Demo_Video-Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white" /></a>
         <a href="https://github.com/yousefelgohary/Sadeed"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github" /></a>
         <img src="https://img.shields.io/badge/4th_Place-AI_Hackathon_2026-F59E0B?style=flat-square" />
       </p>
